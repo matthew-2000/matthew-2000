@@ -9,15 +9,7 @@ PhD student in Computer Science · University of Salerno, Italy
 [![Website](https://img.shields.io/badge/Website-matthew--2000.github.io-2563EB?style=flat-square)](https://matthew-2000.github.io)
 [![University](https://img.shields.io/badge/University-UNISA-475569?style=flat-square)](https://www.unisa.it)
 
-<br>
-
-### Exploring complex systems. Building tools to understand them.
-
-I develop software and study how AI, geospatial data, and interactive systems can support more sustainable environments.
-
 </div>
-
-<br>
 
 ## About me
 
